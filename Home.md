@@ -15,6 +15,7 @@ Player reference for mission guides, keys, safes, switches, hidden loot, and gam
 | Article | Summary |
 |---|---|
 | [Mission Index](Missions) | Complete list of all 15 *Thief II* campaign missions in official play order with file mappings. |
+| [Mission 01: Running Interference](Mission-01-Running-Interference) | West Wing tiara compartment and hidden lever, all four gem loot items, and Expert gem requirement notes. |
 | [Mission 02: Shipping ... and Receiving](Mission-02-Shipping-and-Receiving) | 6013 (Mynell Steaks) cooling room ceiling hatch button and safe keys, 5188 backup key, and Building A/B key and puzzle-item table. |
 
 ---

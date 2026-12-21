@@ -17,7 +17,7 @@ Complete catalog of the 15 campaign missions in *Thief II: The Metal Age*, liste
 
 | Order | Mission | File | Status |
 |---:|---|---|---|
-| 1 | Running Interference | `miss1.mis` | Pending |
+| 1 | [Running Interference](Mission-01-Running-Interference) | `miss1.mis` | Documented |
 | 2 | [Shipping ... and Receiving](Mission-02-Shipping-and-Receiving) | `miss2.mis` | Documented |
 | 3 | Framed | `miss4.mis` | Pending |
 | 4 | Ambush! | `miss5.mis` | Pending |
