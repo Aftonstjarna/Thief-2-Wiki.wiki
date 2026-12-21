@@ -4,7 +4,7 @@ Player reference for mission guides, keys, safes, switches, hidden loot, and gam
 
 | Quick Reference | Details |
 |---|---|
-| **Navigation** | [Mission Index](Missions) |
+| **Navigation** | [Mission Index](Missions) · [Easter Eggs & Hidden Treasures](Easter-Eggs-and-Hidden-Treasures) |
 | **Mission Files** | `miss1.mis`–`miss16.mis` (`miss3` unused) |
 | **Gamesys** | `dark.gam` |
 
