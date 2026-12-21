@@ -1,0 +1,23 @@
+# Thief II: The Metal Age Wiki
+
+Player reference for mission guides, keys, safes, switches, hidden loot, and gameplay notes verified directly against *Thief II: The Metal Age* mission and gamesys files.
+
+| Quick Reference | Details |
+|---|---|
+| **Navigation** | [Mission Index](Missions) |
+| **Mission Files** | `miss1.mis`–`miss16.mis` (`miss3` unused) |
+| **Gamesys** | `dark.gam` |
+
+---
+
+## Campaign Missions
+
+| Article | Summary |
+|---|---|
+| [Mission Index](Missions) | Complete list of all 15 *Thief II* campaign missions in official play order with file mappings. |
+| [Mission 02: Shipping ... and Receiving](Mission-02-Shipping-and-Receiving) | 6013 (Mynell Steaks) cooling room ceiling hatch button and safe keys, 5188 backup key, and Building A/B key and puzzle-item table. |
+
+---
+
+> [!NOTE]
+> Mission notes and reference tables in this wiki were verified directly against retail *Thief II* mission and gamesys files with AI assistance.
