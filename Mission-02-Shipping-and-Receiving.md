@@ -9,7 +9,7 @@ Verified keys, safes, switches, and puzzle items for *Shipping ... and Receiving
 | **Category** | [Campaign Missions](Missions#campaign-mission-list) |
 | **Mission File** | `miss2.mis` |
 | **Setting** | Shoalsgate Docks (Building A and Building B storage warehouses) |
-| **Verified Against** | `miss2.mis`, `dark.gam`, `strings/english/TITLES.STR`, `books/english/M02P*.STR`, `books/english/M02B11.STR` |
+| **Verified Against** | `miss2.mis`, `dark.gam`, `strings/english/TITLES.STR`, `books/english/M02P*.STR`, `books/english/M02B11.STR`, `intrface/miss2/english/PAGE003–004.PCX` |
 
 **Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [All 7 spice bags](#all-7-spice-bags) · [Ship cargo hold secret (zombie crate)](#ship-cargo-hold-secret-zombie-crate) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
 
@@ -26,16 +26,18 @@ Two identical copies of the key (`Key5`, `KeySrc (0, 1, 4)`) unlock the safe (`#
 
 ## Building B and Captain Davidson's spice caches
 
-**Captain Davidson** (`#1230`) uses the `ThiefMale` (`-1518`) archetype, so he appears as a patrolling thief/smuggler carrying **Davidson's key** (`#1233`, `Name_davkey`, `KeySrc (0, 1, 3)`). His patrol links run between his ship moored east of Building B (`(431.0, 76.3, -4.6)` / `#703`) and the **Building B ground floor** (`#705` at `(237.0, 67.7, -8.5)`), so you can take the key either aboard the ship or inside Building B.
+**Captain Davidson** (`#1230`) uses the `ThiefMale` (`-1518`) archetype, so he appears as a patrolling thief/smuggler carrying **Davidson's key** (`#1233`, `Name_davkey`, `KeySrc (0, 1, 3)`). His patrol links run between his ship moored at the docks south of Building B and the main 1st-floor warehouse hall in Building B, so you can take the key either aboard the ship or inside Building B.
+
+On the in-game Building B maps (`PAGE003.PCX` and `PAGE004.PCX`), **left is west** (Material Storage / Project Bay side), **right is east** (Packaging / Rare Artifact Bay side), and **bottom is south** (facing the docks). Beneath the two rows of 2nd-floor offices sit the **west and east 1st-floor crate aisles**, each lined with three slanted breakable glass skylights (`BreakWin`) along the exterior 2nd-floor catwalks (reached via the exterior metal ladders `#491` on the west side and `#396` on the east side).
 
 All four of Davidson's Building B hidden cache lockboxes match `KeyDst (0, 1, 3)` with no `PickCfg`, so they cannot be lockpicked and require Davidson's key (`#1233`):
 
-| Cache | Lockbox ObjID | Secret Panel | Level / Position | Contents |
-|---|---:|---:|---|---|
-| **Cache 1** | `#1245` | `#1135` | Upper floor (`(301.9, 26.4, 15.3)`) | Rare spice (`#285`) |
-| **Cache 2** | `#1246` | `#1241` | Mid-level (`(284.1, 114.1, 6.0)`) | Rare spice (`#280`) |
-| **Cache 3** | `#1249` | `#1243` | Mid-level (`(234.6, 111.2, 0.1)`) | Rare spice (`#286`) |
-| **Cache 4** (skylight crate pit) | `#1250` | `#1244` | Bottom floor (`(269.7, 29.9, -8.9)`) | Rare spice (`#284`), Invisibility Potion (`#1247`), and Flare (`#1248`) |
+| Cache | Location & Surroundings | Lockbox / Panel | How to Reach | Contents |
+|---|---|---|---|---|
+| **Cache 1** | **J. Osterlind's Office** (2nd floor, southwest / bottom-left office on the map). Flush secret panel sits on the **south (dock-facing) wall** right beside Osterlind's desk, which holds Osterlind's letter to Davidson (`m02b10.str`). | Lockbox `#1245` / Panel `#1135` | Both the inner (`#417`) and outer (`#469`) doors are locked and take Davidson's key (`#1233`). | Rare spice (`#285`) |
+| **Cache 2** | **East (right) 1st-floor crate aisle, south/dock end.** Carved into the top of a **tall stacked crate** directly under the **south-east exterior skylight (`#857`)**, below J. Hermann's and the Accounting Secretary's offices and near the south-east red exterior door (`#509`). Panel faces east toward the skylight. | Lockbox `#1246` / Panel `#1241` | Drop through skylight `#857` or climb the stepped crates from the east-side floor. Continuing south along the same upper crate ledge leads to a secret (`FindSecretTrap #2125`) with a locked Footlocker (`#928`) holding a Rope Arrow (`#1242`). | Rare spice (`#280`) |
+| **Cache 3** | **East (right) 1st-floor crate aisle, north end.** Inside a **square hollow pocket carved into the top of the large north-end crate stack** against the Mechanist Packaging Bay wall, under the **north-east exterior skylight (`#859`)** below the Mechanist City Planner's office and near the north-east red exterior door (`#475`). Panel sits inside the pocket facing south. | Lockbox `#1249` / Panel `#1243` | Drop through skylight `#859` onto the north crate stack, or mantle up the stepped crates from the north-east floor and drop into the pocket. | Rare spice (`#286`) |
+| **Cache 4** | **West (left) 1st-floor crate aisle, middle section.** Ground-level **walled-in crate pit** directly below **Mechanist Project Planning** (middle office on the west/left row) and east of the middle west-side red door (`#483`, secure door). | Lockbox `#1250` / Panel `#1244` | No ground doorway leads in: break and drop through the **middle west-side exterior skylight (`#862`)** onto the lower crates and down into the pit. Mantle back out using the lower stepped crates on the west/north edge. | Rare spice (`#284`), Invisibility Potion (`#1247`), and Flare (`#1248`) |
 
 Davidson's key (`#1233`) also unlocks his Building B doors (`#417`, `#469`), ship door (`#1132`), and ship sea chests (`#1175`, `#2124`).
 
@@ -47,13 +49,13 @@ The mission objective asks for **5** bags of spice, and `miss2.mis` contains **7
 
 | Bag | ObjID | Area | How to Obtain / Trigger |
 |---|---:|---|---|
-| **1** | `#285` | Building B, upper floor | Cache 1: lockbox `#1245` / secret panel `#1135` (`(304.5, 26.5, 14.5)`), requires Davidson's key `#1233`. |
-| **2** | `#280` | Building B, mid-level | Cache 2: lockbox `#1246` / secret panel `#1241` (`(284.0, 111.9, 4.7)`), requires Davidson's key `#1233`. |
-| **3** | `#286` | Building B, mid-level | Cache 3: lockbox `#1249` / secret panel `#1243` (`(231.8, 111.8, -0.7)`), requires Davidson's key `#1233`. |
-| **4** | `#284` | Building B, bottom floor (skylight crate pit) | Cache 4: lockbox `#1250` / secret panel `#1244` (`(271.2, 31.5, -9.7)`), requires Davidson's key `#1233`. Also holds Invisibility Potion `#1247` and Flare `#1248`. |
-| **5** | `#283` | Captain Davidson's ship, mid-deck (west) | Carried by pirate/smuggler `#708` (`ThiefMale`) near the barrels (`(417.0, 75.8, -5.4)`). Triggers `RelayTrap #1950` → `QuestVarTrap #282`. |
-| **6** | `#287` | Captain Davidson's ship, mid-deck (east) | Inside frobbable secret sliding wall panel `#1240` (`3.5x4secret-door` at `(452.2, 78.0, -5.2)`, `FindSecretTrap #1036`), beside two apples and a cucumber. |
-| **7** | `#288` | Blue room (teleported on trigger) | **Easter-egg / secret bag** (`(-82.1, -104.7, -3.1)` initially). Spawns via either trigger below (can only be looted once). |
+| **1** | `#285` | Building B, 2nd floor (southwest office) | Cache 1: J. Osterlind's Office, secret panel `#1135` / lockbox `#1245` on the south wall beside Osterlind's desk (requires Davidson's key `#1233`). |
+| **2** | `#280` | Building B, east 1st-floor crate aisle (south end) | Cache 2: top of the tall crate stack under south-east skylight `#857`, panel `#1241` / lockbox `#1246` facing east (requires Davidson's key `#1233`). |
+| **3** | `#286` | Building B, east 1st-floor crate aisle (north end) | Cache 3: hollow pocket atop the north-end crate stack under north-east skylight `#859`, panel `#1243` / lockbox `#1249` facing south (requires Davidson's key `#1233`). |
+| **4** | `#284` | Building B, west 1st-floor crate aisle (middle pit) | Cache 4: walled-in ground-level crate pit under middle west-side skylight `#862`, panel `#1244` / lockbox `#1250` (requires Davidson's key `#1233`). Also holds Invisibility Potion `#1247` and Flare `#1248`. |
+| **5** | `#283` | Captain Davidson's ship, mid-deck (west) | Carried by pirate/smuggler `#708` (`ThiefMale`) near the barrels on the west side of the mid-deck. Triggers `RelayTrap #1950` → `QuestVarTrap #282`. |
+| **6** | `#287` | Captain Davidson's ship, mid-deck (east) | Inside frobbable secret sliding wall panel `#1240` (`3.5x4secret-door`, `FindSecretTrap #1036`) on the east side of the mid-deck, beside two apples and a cucumber. |
+| **7** | `#288` | Off-map blue room (teleported on trigger) | **Easter-egg / secret bag.** Spawns via either trigger below (can only be looted once). |
 
 ### The 7th spice bag (`#288`)
 
