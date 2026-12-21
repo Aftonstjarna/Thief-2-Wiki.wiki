@@ -9,9 +9,9 @@ Verified keys, safes, switches, and puzzle items for *Shipping ... and Receiving
 | **Category** | [Campaign Missions](Missions#campaign-mission-list) |
 | **Mission File** | `miss2.mis` |
 | **Setting** | Shoalsgate Docks (Building A and Building B storage warehouses) |
-| **Verified Against** | `miss2.mis`, `dark.gam`, `strings/english/TITLES.STR`, `books/english/M02P*.STR`, `books/english/M02B11.STR`, `intrface/miss2/english/PAGE003–004.PCX` |
+| **Verified Against** | `miss2.mis`, `dark.gam`, `strings/english/TITLES.STR`, `books/english/M02P*.STR`, `books/english/M02B11.STR`, `books/english/M02B14.STR`, `books/english/M02BB14.STR`, `intrface/miss2/english/PAGE003–004.PCX` |
 
-**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [All 7 spice bags](#all-7-spice-bags) · [Ship cargo hold secret (zombie crate)](#ship-cargo-hold-secret-zombie-crate) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
+**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [All 7 spice bags](#all-7-spice-bags) · [Ship cargo hold secret (zombie crate)](#ship-cargo-hold-secret-zombie-crate) · [Secret keypad codes (0420, 0666, 7002)](#secret-keypad-codes-0420-0666-7002) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
 
 ---
 
@@ -61,7 +61,7 @@ The mission objective asks for **5** bags of spice, and `miss2.mis` contains **7
 
 Bag `#288` starts off-map in the blue room and is wired to two separate `TeleportTrap` triggers that move the same single object into the level:
 
-1. **`0420` keypad easter egg (Building A Main Office)**: Entering **`0420`** on the Building A Main Office keypad (`#1047`–`#1056`) fires `QuestVarTrigger #1271` (`"0420:door_combo`) → `TeleportTrap #1272`, spawning `#288` directly above the keypad odometer (`#1017` at `(-24.1, -28.7, 19.7)`).
+1. **`0420` keypad easter egg (Building A Main Office)**: Entering **`0420`** on any Building A `door_combo` keypad fires `QuestVarTrigger #1271` (`"0420:door_combo`) → `TeleportTrap #1272`, spawning `#288` directly above the Main Office keypad odometer (`#1017`). See [Secret keypad codes (0420, 0666, 7002)](#secret-keypad-codes-0420-0666-7002).
 2. **Ship's Wheel + Telescope secret (Captain Davidson's ship)**: Using both the **Ship's Wheel (`#1203`)** and the **Telescope (`#1204`)** on the ship's stern/bridge satisfies `RequireAllTrap #1205`, which triggers `FindSecretTrap #308`, opens secret panel `#1173` in Captain Davidson's cabin (next to the `420 Counter` odometer `#289`, which displays `spice_count` starting from `0413` and ticking up to `0420` as you collect bags), and teleports `#288` (`TeleportTrap #1191`) together with a bottle of `FineWine` (`#528`, `TeleportTrap #1206`).
 
 Because both traps move the same `#288` object, you can only collect this bag once — whichever trigger you activate and loot first claims it. Both the `0420` keypad trigger and the `420 Counter` odometer are part of Looking Glass's "rare spice" / 420 easter egg.
@@ -80,6 +80,24 @@ Captain Davidson's ship log (`books/english/M02B11.STR`) only discusses spice sm
 - To keep it lying still like a corpse, the level places the **`M-NewSleeper`** metaprop (`-5704`, `P$CretPose = "bh114321"`) and **`P$AI_Mode = 5`** (`kAIM_Dead`) on it, while `P$FrobInfo = (1, 17, 0)` lets Garrett pick it up and carry it.
 - Unlike `M-PosedCorpse` (`-1832`), which zeroes `P$AirSupply = 0` and `P$BreathCon = (0, 0, 0)`, `M-NewSleeper` leaves breath settings untouched. `#2000` keeps `P$AirSupply = 4000` ms and inherits `ZombieTypes`'s `P$BreathCon` (`max_air = 4000`, `drown_freq = 500`, `drown_damage = 500`, compared to `12` HP).
 - When dropped into the ocean, Dark Engine's breath simulation drains the 4-second air supply and applies 500 drowning damage, slaying `#2000` (`SlayResult = 1`) and triggering its `vzombie` death groan.
+
+---
+
+## Secret keypad codes (0420, 0666, 7002)
+
+All four Building A bay-control keypads (`#1017` in the Main Office, `#670`, `#1479`, and `#1058` in the east Building A shack) share a single `door_combo` quest variable. Entering any of the three hidden codes on any Building A keypad fires its matching `QuestVarTrigger`:
+
+| Code | Trigger & Trap Chain | Target Object(s) | Effect |
+|---|---|---|---|
+| **`0420`** | `QuestVarTrigger #1271` (`"0420:door_combo`) → `TeleportTrap #1272` | Spice bag `#288` (`20` goods) | Teleports the 7th spice bag directly above the Building A Main Office keypad (`#1017`). Shares the same object as the Ship's Wheel + Telescope secret, so it adds no extra loot if already collected there. |
+| **`0666`** | `QuestVarTrigger #322` (`"0666:door_combo`) → `TeleportTrap #1906` | Statue `stat7` (`#534`, `15` goods) | Moves the existing `stat7` statue out of **Lord Porter's Fine Art (`6937`, 1st floor)** onto the floor of the **east Building A keypad shack (`#1058`)**. Adds no extra loot. |
+| **`7002`** | `QuestVarTrigger #1899` (`"7002:door_combo`) → `TeleportTrap #1896` (`#1894`) & `TeleportTrap #1898` (`#1215`) | Scrolls `#1215` (`M02B14.STR`) and `#1894` (`M02BB14.STR`) | Swaps Lord Porter's regular appointments scroll (`#1215`) on the 2nd-floor desk in **6937** into the off-map blue room and replaces it with the alternate, explicit brothel appointments scroll (`#1894`). An additional unused `QuestVarTrigger #1030` (`"7002 trig"`) points to an empty `TeleportTrap #1028`. |
+
+### Discovery notes
+
+- The **`7002`** scroll-swap code and the **`420 Counter`** odometer (`#289`) were documented early in classic *Thief II* guides and on Thief Wiki.
+- For the **`0420` keypad trigger**, the earliest publicly indexed recording online is the YouTube video [*"Thief 2 - Shipping and Receiving - Spice bag glitch, easter egg, secret?"*](https://www.youtube.com/watch?v=xmYQ4QQ9amE) (uploaded **June 18, 2020**), followed by a **January 8, 2023** r/Thief comment by `Wispmage` covering both `0420` and `0666`.
+- An earlier discovery in an unindexed **TTLG forum (`ttlg.com/forums`)** thread is possible, since search engines do not reliably crawl TTLG's full 2000–2020 archive and all three `door_combo` triggers (`0420`, `0666`, `7002`) sit in plain view inside `miss2.mis`.
 
 ---
 
