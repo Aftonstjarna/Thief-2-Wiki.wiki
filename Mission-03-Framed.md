@@ -12,7 +12,7 @@ Verified easter eggs, joke notes, unused text strings, and secret notes for *Fra
 | **Official Secrets** | `2` (`FindSecretTrap #2044`, `#2045`) |
 | **Verified Against** | `miss4.mis`, `dark.gam`, `books/english/M04*.STR` |
 
-**Contents:** [Dancing Zombies easter egg](#dancing-zombies-easter-egg) · [In-game joke notes and references](#in-game-joke-notes-and-references) · [Unused wanted poster strings](#unused-wanted-poster-strings) · [Hidden treasures and secret areas](#hidden-treasures-and-secret-areas) · [See also](#see-also)
+**Contents:** [Dancing Zombies easter egg](#dancing-zombies-easter-egg) · [Haunted basement cellblock](#haunted-basement-cellblock) · [In-game joke notes and references](#in-game-joke-notes-and-references) · [Unused wanted poster strings](#unused-wanted-poster-strings) · [Hidden treasures and secret areas](#hidden-treasures-and-secret-areas) · [See also](#see-also)
 
 ---
 
@@ -23,6 +23,25 @@ Two zombies are placed out of bounds behind the spiked `10'ironFence` (`#995`, `
 - **`#1693` (`FemZombie`)** and **`#1743` (`FreshZombie`)** both carry `P$MotActorT = "DancerOne"` (`Motion -> ActorTagList`) and share a single patrol link (`L$AICurrent`) to patrol point **`#952` (`zompt`)**.
 - That actor tag overrides their normal shambling animation, causing both zombies to loop a dancing motion in the unmapped alley.
 - To see them without cheats, toss a **Scouting Orb** over the spiked iron fence to the left right at mission start and look down the alley.
+
+---
+
+## Haunted basement cellblock
+
+The basement prison wing (around ambient markers `#1828`–`#1830`, `amb prison*`) holds seven ghostly apparitions placed on the `MalePaganPhantom` (`-2251`) → `Phantom` (`-2250`) archetype chain in `dark.gam`:
+
+- Every phantom inherits `AI_Team = 1` (`Neutral`), `AI_NonHostility = 6` (`Always`), `NonPhysCreature = 1`, `RenderType = 2` (`Unlit`), plus the `FireProof` and `WeaponProof` metaprops.
+- **Hammer Haunt (`#908`)** overrides `ModelName = "haunt01"`, `SpchVoice = "vhaunt"`, `Class Tags = "CreatureType Haunt"`, and `RenderAlpha = 0.05`. Because it inherits from `Phantom` instead of the combat `Haunt` (`-1320`) archetype, it is intentionally non-hostile and never attacks Garrett.
+
+| ObjID | Model | Metaprops / Notes |
+|---:|---|---|
+| `#168` | `paganm01` | Inherits `MalePaganPhantom` defaults (`RenderAlpha = 1.0`, `RenderType = 0`). |
+| `#251` | `ThiefM02` | `M-NoBabble`, voice `vthief2`; linked to conversation `#932` (`ThiefPris`). |
+| `#254` | `ThiefW01` | Inherits `MalePaganPhantom` defaults. |
+| `#281` | `PrisW01` | `M-NoBabble`; linked to conversation `#1136` (`LadyPris`). |
+| `#285` | `PrisM03` | Inherits `MalePaganPhantom` defaults. |
+| `#286` | `PrisM01` | `M-NoBabble`; linked to conversation `#1264` (`GuyPris`). |
+| `#908` | `haunt01` | Hammer Haunt phantom; voice `vhaunt`, `Class Tags = "CreatureType Haunt"`, `RenderAlpha = 0.05`. |
 
 ---
 
@@ -67,7 +86,7 @@ Unlike *Shipping ... and Receiving*, the vault keypad in `miss4.mis` has **no hi
 | **Truart's Office fireplace & clockworks flue** | `FindSecretTrap #2044`, panels `#415`, `#1121`, `#1594` | Pull **`TorchLever #1511`** or **`#1579`** (and **`Up/Down Switch #1595`**) near Truart's fireplace (`#740`, `#1522`). | Hidden clockworks passage (`SL26`, beside `#877` ClockWorks and clock face `#860`). |
 | **Records Hall (`RH10`)** | `LibSecretDoor #597` | Flip **`Up/Down Switch #599`** near `CamoButton-Book #937` to open the bookshelf door. | Hidden Records Hall shortcut. |
 | **Main Office (1st floor)** | Doors `#222`, `#1759` | Pull **`TorchLever #226`** near the Locker Room sign (`M04sgn01.str`) for `#222`; flip **`Flat Switch #1858`** beside ladder `#232` for `#1759`. | Hidden Main Office wall passages. |
-| **Basement tunnels (`Tunnel1`, `Tunnel2`)** | Doors `#343`, `#207` | Pull **`TorchLever #27`** near the barred door (`#1009`) for `#343`, and **`TorchLever #205`** near `ControlPanel #153` for `#207`. | Hidden basement stone passages. |
+| **Basement tunnels (`Tunnel1`, `Tunnel2`)** | Doors `#343`, `#207` | Pull **`TorchLever #27`** (paired with **`#1758`** via `FrobProxy`) near the barred door (`#1009`) for `#343`, and **`TorchLever #205`** near `ControlPanel #153` for `#207`. | Hidden basement stone passages. |
 
 ### High-value treasures (`≥100g`)
 
