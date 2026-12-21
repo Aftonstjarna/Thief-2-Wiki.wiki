@@ -11,7 +11,7 @@ Verified keys, safes, switches, and puzzle items for *Shipping ... and Receiving
 | **Setting** | Shoalsgate Docks (Building A and Building B storage warehouses) |
 | **Verified Against** | `miss2.mis`, `dark.gam`, `strings/english/TITLES.STR`, `books/english/M02P*.STR` |
 
-**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
+**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [All 7 spice bags](#all-7-spice-bags) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
 
 ---
 
@@ -38,6 +38,31 @@ All four of Davidson's Building B hidden cache lockboxes match `KeyDst (0, 1, 3)
 | **Cache 4** (skylight crate pit) | `#1250` | `#1244` | Bottom floor (`(269.7, 29.9, -8.9)`) | Rare spice (`#284`), Invisibility Potion (`#1247`), and Flare (`#1248`) |
 
 Davidson's key (`#1233`) also unlocks his Building B doors (`#417`, `#469`), ship door (`#1132`), and ship sea chests (`#1175`, `#2124`).
+
+---
+
+## All 7 spice bags
+
+The mission objective asks for **5** bags of spice, and `miss2.mis` contains **7** spice objects (`20` goods each). Every bag increments the `spice_count` quest variable via `QuestVarTrap #282` (`+1:spice_count`):
+
+| Bag | ObjID | Area | How to Obtain / Trigger |
+|---|---:|---|---|
+| **1** | `#285` | Building B, upper floor | Cache 1: lockbox `#1245` / secret panel `#1135` (`(304.5, 26.5, 14.5)`), requires Davidson's key `#1233`. |
+| **2** | `#280` | Building B, mid-level | Cache 2: lockbox `#1246` / secret panel `#1241` (`(284.0, 111.9, 4.7)`), requires Davidson's key `#1233`. |
+| **3** | `#286` | Building B, mid-level | Cache 3: lockbox `#1249` / secret panel `#1243` (`(231.8, 111.8, -0.7)`), requires Davidson's key `#1233`. |
+| **4** | `#284` | Building B, bottom floor (skylight crate pit) | Cache 4: lockbox `#1250` / secret panel `#1244` (`(271.2, 31.5, -9.7)`), requires Davidson's key `#1233`. Also holds Invisibility Potion `#1247` and Flare `#1248`. |
+| **5** | `#283` | Captain Davidson's ship, mid-deck (west) | Carried by pirate/smuggler `#708` (`ThiefMale`) near the barrels (`(417.0, 75.8, -5.4)`). Triggers `RelayTrap #1950` → `QuestVarTrap #282`. |
+| **6** | `#287` | Captain Davidson's ship, mid-deck (east) | Inside frobbable secret sliding wall panel `#1240` (`3.5x4secret-door` at `(452.2, 78.0, -5.2)`, `FindSecretTrap #1036`), beside two apples and a cucumber. |
+| **7** | `#288` | Blue room (teleported on trigger) | **Easter-egg / secret bag** (`(-82.1, -104.7, -3.1)` initially). Spawns via either trigger below (can only be looted once). |
+
+### The 7th spice bag (`#288`)
+
+Bag `#288` starts off-map in the blue room and is wired to two separate `TeleportTrap` triggers that move the same single object into the level:
+
+1. **`0420` keypad easter egg (Building A Main Office)**: Entering **`0420`** on the Building A Main Office keypad (`#1047`–`#1056`) fires `QuestVarTrigger #1271` (`"0420:door_combo`) → `TeleportTrap #1272`, spawning `#288` directly above the keypad odometer (`#1017` at `(-24.1, -28.7, 19.7)`).
+2. **Ship's Wheel + Telescope secret (Captain Davidson's ship)**: Using both the **Ship's Wheel (`#1203`)** and the **Telescope (`#1204`)** on the ship's stern/bridge satisfies `RequireAllTrap #1205`, which triggers `FindSecretTrap #308`, opens secret panel `#1173` in Captain Davidson's cabin (next to the `420 Counter` odometer `#289`, which tracks `spice_count`), and teleports `#288` (`TeleportTrap #1191`) together with a bottle of `FineWine` (`#528`, `TeleportTrap #1206`).
+
+Because both traps move the same `#288` object, you can only collect this bag once — whichever trigger you activate and loot first claims it.
 
 ---
 
