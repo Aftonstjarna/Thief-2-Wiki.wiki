@@ -11,7 +11,7 @@ Verified keys, safes, switches, and puzzle items for *Shipping ... and Receiving
 | **Setting** | Shoalsgate Docks (Building A and Building B storage warehouses) |
 | **Verified Against** | `miss2.mis`, `dark.gam`, `strings/english/TITLES.STR`, `books/english/M02P*.STR`, `books/english/M02B11.STR`, `books/english/M02B14.STR`, `books/english/M02BB14.STR`, `intrface/miss2/english/PAGE003–004.PCX` |
 
-**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [All 7 spice bags](#all-7-spice-bags) · [Ship cargo hold secret (zombie crate)](#ship-cargo-hold-secret-zombie-crate) · [Secret keypad codes (0420, 0666, 7002)](#secret-keypad-codes-0420-0666-7002) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
+**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [All 7 spice bags](#all-7-spice-bags) · [Ship cargo hold secret (zombie crate)](#ship-cargo-hold-secret-zombie-crate) · [Secret keypad codes (0420, 0666, 7002)](#secret-keypad-codes-0420-0666-7002) · [Other hidden treasures and secret areas](#other-hidden-treasures-and-secret-areas) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
 
 ---
 
@@ -101,6 +101,26 @@ All four Building A bay-control keypads (`#1017` in the Main Office, `#670`, `#1
 
 ---
 
+## Other hidden treasures and secret areas
+
+Beyond the Building B spice caches, ship hold crate, and `door_combo` easter eggs above, `miss2.mis` tracks additional `FindSecretTrap` secrets and hidden supply panels across the docks:
+
+| Area | Secret / ObjID | Surroundings & How to Reach | Contents |
+|---|---|---|---|
+| **7933 (Gilver Exporting)** | `FindSecretTrap #202` | Upper office near Gilver's journal (`m02b06.str`) and archery practice dummies (`#1344`, `#1345`). Look beside/behind the astrology chart (`AstroChart2 #1220`). | **`100g` Gemstone (`#1221`)** |
+| **6937 (Lord Porter's Fine Art), 1st floor** | `FindSecretTrap #1800` | Press the hidden `ElevatorButton #144` beside `Painting8 #257` and gold plaque `m02p12.str` (near the floor lamps). | Secret passage trigger |
+| **6937 (Lord Porter's Fine Art), 2nd floor** | `FindSecretTrap #1801` | On the `6937a` catwalk near elevator platform `#748`, press hidden `ElevatorButton #820`. | Secret catwalk access |
+| **0266 (Lucky Selentura)** | `FindSecretTrap #2126` | Open **Safe `#1959`** using Lucky's key (`#1958`, inside moneybox `#1957`). | Gold Dice (`#1008`) and Gold Candlestick (`#895`) |
+| **0590 (Kilgore Weapon Smithing)** | `FindSecretTrap #2129` | Open **`FootLocker #1833`** behind the iron fence in the spider area. | `GoldHammer` (`#299`) |
+| **6013 (Mynell Steaks)** | `FindSecretTrap #2130` | Open **Safe `#1011`** using the 6013 safe key (`#1897` from cooling room hatch or `#1932` from 5188). | Safe loot |
+| **Exterior burnt-wood shack (`0_005`)** | `FindSecretTrap #1903` & panel `#1149` | Open `FootLocker #1901` in the burnt-wood shack. Nearby beside the `CannonTurret #1103`, open sliding panel `#1149`. | `RopeArrow` (`#1902`); panel `#1149` hides `stat3` (`#1267`), three Flares (`#1269`, `#1270`, `#1273`), and a Scouting Orb (`#1614`) |
+| **Collector Tower cache (`0_000`)** | Panel `#1141` | Sliding panel `#1141` near the Collector Tower (`#1888`) and `QuestVarTrigger #290` (`>417:spice_count`). | Two Flashbombs (`#1268`, `#1274`) and a Flare (`#1275`) |
+| **Building B, 3rd floor (President Rampone's Office)** | `FindSecretTrap #1635` | Pull **`CamoButton-Book #1144`** on the bookshelf near Rampone's journal (`m02b07.str`) to open `LibSecretDoor #1139`. | Hidden room with Gold Candlestick (`#1143`) |
+| **Building B, 2nd floor (Rare Artifact Bay loft)** | `FindSecretTrap #1956` | Hidden loft near the elevator buttons (`#838`–`#840`) by the Rare Artifact Bay (`secret trig #1955`). | Two Footlockers (`#1951`, `#1952`), Scouting Orb (`#1953`), and Invisibility Potion (`#1954`) |
+| **Captain Davidson's Ship (cabin sea chests)** | `FindSecretTrap #1190`, `#2128` | Unlock `SeaChest #1175` near Davidson's log (`m02b11.str`) and `SeaChest #2124` near cabin door `#1132` (both take Davidson's key `#1233`). | `#2124` holds **`100g` GoldNugget (`#755`)** |
+
+---
+
 ## Keys and puzzle items
 
 All 12 `KeySrc` objects in `miss2.mis`, sorted alphabetically by item name:
@@ -131,3 +151,4 @@ All 12 `KeySrc` objects in `miss2.mis`, sorted alphabetically by item name:
 
 - [Home](Home)
 - [Mission Index](Missions)
+- [Easter Eggs and Hidden Treasures](Easter-Eggs-and-Hidden-Treasures)

@@ -9,9 +9,10 @@ Verified easter eggs, joke notes, unused text strings, and secret notes for *Fra
 | **Category** | [Campaign Missions](Missions#campaign-mission-list) |
 | **Mission File** | `miss4.mis` |
 | **Setting** | Shoalsgate City Watch Station |
+| **Official Secrets** | `2` (`FindSecretTrap #2044`, `#2045`) |
 | **Verified Against** | `miss4.mis`, `dark.gam`, `books/english/M04*.STR` |
 
-**Contents:** [Dancing Zombies easter egg](#dancing-zombies-easter-egg) · [In-game joke notes and references](#in-game-joke-notes-and-references) · [Unused wanted poster strings](#unused-wanted-poster-strings) · [Secrets and keypad note](#secrets-and-keypad-note) · [See also](#see-also)
+**Contents:** [Dancing Zombies easter egg](#dancing-zombies-easter-egg) · [In-game joke notes and references](#in-game-joke-notes-and-references) · [Unused wanted poster strings](#unused-wanted-poster-strings) · [Hidden treasures and secret areas](#hidden-treasures-and-secret-areas) · [See also](#see-also)
 
 ---
 
@@ -52,13 +53,32 @@ Six placeholder and joke string files (`books/english/M04wp01.str`–`M04WP06.ST
 
 ---
 
-## Secrets and keypad note
+## Hidden treasures and secret areas
 
-- **No hidden keypad codes:** Unlike *Shipping ... and Receiving*, the vault keypad in `miss4.mis` has only one `QuestVarTrigger`: `#1065` (`"4026:door_combo"`), the legitimate vault maintenance code from `M04B10.STR`.
-- **Official secret triggers:** `miss4.mis` contains **2** `FindSecretTrap` objects:
-  - `#2044` — linked from torch levers `#1511` and `#1579` (with `#1511` also opening secret wall `#415`).
-  - `#2045` — linked from inverter `#140` (which opens `secretbanner #74`) and switch `#1577` (which opens secret door `#670`).
-- Additional hidden switches and secret doors exist without `FindSecretTrap` triggers, such as `LibSecretDoor #597` operated by switch `#599`.
+Unlike *Shipping ... and Receiving*, the vault keypad in `miss4.mis` has **no hidden easter-egg codes** — `#1065` (`"4026:door_combo"`) is the only `QuestVarTrigger` in the mission (the legitimate vault maintenance code from `M04B10.STR`).
+
+### Secret doors and passages
+
+| Area | ObjID(s) | Surroundings & How to Reach | Contents / Destination |
+|---|---|---|---|
+| **Front Desk (1st floor)** | Panel `#1537` | Behind the Front Desk, press hidden **`Button #1104`** right beside the *Alarm Enable* (`M04sgn26.str`) and *Main Gate* (`M04sgn27.str`) plaques. | Four **Gold Coin Stacks** (`#135`, `#1080`, `#1117`, `#1123`). |
+| **Armory (1st floor)** | Door `#1165` | Press hidden **`ElevatorButton #633`** to open stone secret door `#1165`. | Invisibility Potion (`#1386`), Flashbomb (`#390`), two Healing Potions (`#1304`, `#1306`), Water Crystal (`#596`). |
+| **Warden Affairs Division → Evidence Room** | `FindSecretTrap #2045`, `secretbanner #74`, door `#670` | In the 2nd-floor Warden Affairs Division (`WAD`), trigger **`CamoButton-Book #1863`** / switch `#195` (through `Inverter #140`) to open `secretbanner #74`. Climb vertical ladder `#1299` up the flue and flip **`Up/Down Switch #1577`** to open `#670`. | Secret access straight into the 3rd-floor Evidence Room. |
+| **Truart's Office fireplace & clockworks flue** | `FindSecretTrap #2044`, panels `#415`, `#1121`, `#1594` | Pull **`TorchLever #1511`** or **`#1579`** (and **`Up/Down Switch #1595`**) near Truart's fireplace (`#740`, `#1522`). | Hidden clockworks passage (`SL26`, beside `#877` ClockWorks and clock face `#860`). |
+| **Records Hall (`RH10`)** | `LibSecretDoor #597` | Flip **`Up/Down Switch #599`** near `CamoButton-Book #937` to open the bookshelf door. | Hidden Records Hall shortcut. |
+| **Main Office (1st floor)** | Doors `#222`, `#1759` | Pull **`TorchLever #226`** near the Locker Room sign (`M04sgn01.str`) for `#222`; flip **`Flat Switch #1858`** beside ladder `#232` for `#1759`. | Hidden Main Office wall passages. |
+| **Basement tunnels (`Tunnel1`, `Tunnel2`)** | Doors `#343`, `#207` | Pull **`TorchLever #27`** near the barred door (`#1009`) for `#343`, and **`TorchLever #205`** near `ControlPanel #153` for `#207`. | Hidden basement stone passages. |
+
+### High-value treasures (`≥100g`)
+
+| Item | Value | Room / Area | Surroundings & How to Reach |
+|---|---:|---|---|
+| **Tiara (`#224`)** | `125g` (`75` gold, `50` gems) | 3rd-floor Vault / Crime Scene (`#993`) | Inside the Evidence Vault (disable sentries with maintenance code `4026`), beside statues (`#854`, `#855`) and Copper Coin Stacks (`#960`, `#961`). |
+| **Gem Rings (`#603`, `#613`)** | `100g` each | 3rd-floor Vault / Crime Scene (`#993`) | Inside the same vault beside Silver Coin Stacks (`#953`, `#987`) and the `CannonTurret #1622`. |
+| **Purse (`#77`)** | `100g` | Basement Morgue (`#1550`) | Carried by posed corpse `#376` lying beside the *"Pagan worship"* coroner's report (`#2060`, `M04B06.STR`). |
+| **Gold Ring (`#2012`)** | `100g` | 2nd-floor Robbery Office (`#1926`) | On/beside Victorian desk `#1255`, lamp `#1193`, and gold desk accessories. |
+| **Gold Vase (`#2008`)** | `100g` | 2nd-floor Waiting Room (`#1924`) | On table `#916` between the Victorian couches (`#914`, `#1380`). |
+| **Indigo Vase (`#1557`)** | `100g` | 3rd-floor Truart's Office (`#1593`) | Beside decorative plate `#1938` and plain vase `#1555` near the fireplace secret (`#1594`). |
 
 ---
 
@@ -66,3 +86,4 @@ Six placeholder and joke string files (`books/english/M04wp01.str`–`M04WP06.ST
 
 - [Home](Home)
 - [Mission Index](Missions)
+- [Easter Eggs and Hidden Treasures](Easter-Eggs-and-Hidden-Treasures)
