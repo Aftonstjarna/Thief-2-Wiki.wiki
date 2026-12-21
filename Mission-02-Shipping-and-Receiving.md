@@ -11,7 +11,7 @@ Verified keys, safes, switches, and puzzle items for *Shipping ... and Receiving
 | **Setting** | Shoalsgate Docks (Building A and Building B storage warehouses) |
 | **Verified Against** | `miss2.mis`, `dark.gam`, `strings/english/TITLES.STR`, `books/english/M02P*.STR` |
 
-**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
+**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
 
 ---
 
@@ -24,6 +24,23 @@ Two identical copies of the key (`Key5`, `KeySrc (0, 1, 4)`) unlock the safe (`#
 
 ---
 
+## Building B and Captain Davidson's spice caches
+
+**Captain Davidson** (`#1230`) uses the `ThiefMale` (`-1518`) archetype, so he appears as a patrolling thief/smuggler carrying **Davidson's key** (`#1233`, `Name_davkey`, `KeySrc (0, 1, 3)`). His patrol links run between his ship moored east of Building B (`(431.0, 76.3, -4.6)` / `#703`) and the **Building B ground floor** (`#705` at `(237.0, 67.7, -8.5)`), so you can take the key either aboard the ship or inside Building B.
+
+All four of Davidson's Building B hidden cache lockboxes match `KeyDst (0, 1, 3)` with no `PickCfg`, so they cannot be lockpicked and require Davidson's key (`#1233`):
+
+| Cache | Lockbox ObjID | Secret Panel | Level / Position | Contents |
+|---|---:|---:|---|---|
+| **Cache 1** | `#1245` | `#1135` | Upper floor (`(301.9, 26.4, 15.3)`) | Rare spice (`#285`) |
+| **Cache 2** | `#1246` | `#1241` | Mid-level (`(284.1, 114.1, 6.0)`) | Rare spice (`#280`) |
+| **Cache 3** | `#1249` | `#1243` | Mid-level (`(234.6, 111.2, 0.1)`) | Rare spice (`#286`) |
+| **Cache 4** (skylight crate pit) | `#1250` | `#1244` | Bottom floor (`(269.7, 29.9, -8.9)`) | Rare spice (`#284`), Invisibility Potion (`#1247`), and Flare (`#1248`) |
+
+Davidson's key (`#1233`) also unlocks his Building B doors (`#417`, `#469`), ship door (`#1132`), and ship sea chests (`#1175`, `#2124`).
+
+---
+
 ## Keys and puzzle items
 
 All 12 `KeySrc` objects in `miss2.mis`, sorted alphabetically by item name:
@@ -32,7 +49,7 @@ All 12 `KeySrc` objects in `miss2.mis`, sorted alphabetically by item name:
 |---|---|---|---|---|---|
 | **Building A key** (3 copies) | `#959`, `#970`, `#1330` | `Name_BldAKey` | `(0, 1, 0)` | Held by Building A guards (`#671`, `#667`); one loose copy (`#970`) | Building A lockboxes (`#316`, `#940`, `#954`, `#967`, etc.) |
 | **Building B key** | `#500` | `Name_BldbKey` | `(0, 1, 1)` | Held by a Building B sword guard (`#679`) | Building B lockboxes (`#988`, `#991`, `#993`, `#994`, etc.) |
-| **Davidson's key** | `#1233` | `Name_davkey` | `(0, 1, 3)` | Held by Captain Davidson (`#1230`) | Davidson's dock/ship lockboxes and doors (`#417`, `#469`, `#1249`, `#1250`) |
+| **Davidson's key** | `#1233` | `Name_davkey` | `(0, 1, 3)` | Held by Captain Davidson (`#1230`, `ThiefMale`), patrolling between his ship and Building B's ground floor | Four unpickable Building B spice lockboxes (`#1245`, `#1246`, `#1249`, `#1250`), doors (`#417`, `#469`, `#1132`), and ship sea chests (`#1175`, `#2124`) |
 | **False shipping label** | `#279` | `name_shiplabel` | `(0, 2, 9)` | Loose item (`(65.7, -83.6, -5.0)`) | Shipping label slot (`#320`) |
 | **Kilgore's key** | `#1592` | `KilgoreKey` | `(1, 1, 0)` | Held by Kilgore (`#1510`) | Master bit set for Region 1; opens Region 1 locks including `#507` and `#730` |
 | **Lucky's safe key** | `#1958` | `lucky's key` | `(0, 1, 5)` | Inside moneybox `#1957` | Lucky Selentura's safe (`#1959`) |
