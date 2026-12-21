@@ -9,9 +9,9 @@ Verified keys, safes, switches, and puzzle items for *Shipping ... and Receiving
 | **Category** | [Campaign Missions](Missions#campaign-mission-list) |
 | **Mission File** | `miss2.mis` |
 | **Setting** | Shoalsgate Docks (Building A and Building B storage warehouses) |
-| **Verified Against** | `miss2.mis`, `dark.gam`, `strings/english/TITLES.STR`, `books/english/M02P*.STR` |
+| **Verified Against** | `miss2.mis`, `dark.gam`, `strings/english/TITLES.STR`, `books/english/M02P*.STR`, `books/english/M02B11.STR` |
 
-**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [All 7 spice bags](#all-7-spice-bags) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
+**Contents:** [6013 (Mynell Steaks) cooling room and safe key](#6013-mynell-steaks-cooling-room-and-safe-key) · [Building B and Captain Davidson's spice caches](#building-b-and-captain-davidsons-spice-caches) · [All 7 spice bags](#all-7-spice-bags) · [Ship cargo hold secret (zombie crate)](#ship-cargo-hold-secret-zombie-crate) · [Keys and puzzle items](#keys-and-puzzle-items) · [Notes and quirks](#notes-and-quirks) · [See also](#see-also)
 
 ---
 
@@ -43,7 +43,7 @@ Davidson's key (`#1233`) also unlocks his Building B doors (`#417`, `#469`), shi
 
 ## All 7 spice bags
 
-The mission objective asks for **5** bags of spice, and `miss2.mis` contains **7** spice objects (`20` goods each). Every bag increments the `spice_count` quest variable via `QuestVarTrap #282` (`+1:spice_count`):
+The mission objective asks for **5** bags of spice, and `miss2.mis` contains **7** spice objects (`20` goods each). `QUEST_DB` initializes `spice_count` to **`413`**, and every bag increments it via `QuestVarTrap #282` (`+1:spice_count`), so the **`420 Counter`** odometer (`#289`, `P$TrapQVar = "spice_count"`) inside secret panel `#1173` in Captain Davidson's cabin counts from **`0413`** up to **`0420`** across all 7 bags:
 
 | Bag | ObjID | Area | How to Obtain / Trigger |
 |---|---:|---|---|
@@ -60,9 +60,24 @@ The mission objective asks for **5** bags of spice, and `miss2.mis` contains **7
 Bag `#288` starts off-map in the blue room and is wired to two separate `TeleportTrap` triggers that move the same single object into the level:
 
 1. **`0420` keypad easter egg (Building A Main Office)**: Entering **`0420`** on the Building A Main Office keypad (`#1047`–`#1056`) fires `QuestVarTrigger #1271` (`"0420:door_combo`) → `TeleportTrap #1272`, spawning `#288` directly above the keypad odometer (`#1017` at `(-24.1, -28.7, 19.7)`).
-2. **Ship's Wheel + Telescope secret (Captain Davidson's ship)**: Using both the **Ship's Wheel (`#1203`)** and the **Telescope (`#1204`)** on the ship's stern/bridge satisfies `RequireAllTrap #1205`, which triggers `FindSecretTrap #308`, opens secret panel `#1173` in Captain Davidson's cabin (next to the `420 Counter` odometer `#289`, which tracks `spice_count`), and teleports `#288` (`TeleportTrap #1191`) together with a bottle of `FineWine` (`#528`, `TeleportTrap #1206`).
+2. **Ship's Wheel + Telescope secret (Captain Davidson's ship)**: Using both the **Ship's Wheel (`#1203`)** and the **Telescope (`#1204`)** on the ship's stern/bridge satisfies `RequireAllTrap #1205`, which triggers `FindSecretTrap #308`, opens secret panel `#1173` in Captain Davidson's cabin (next to the `420 Counter` odometer `#289`, which displays `spice_count` starting from `0413` and ticking up to `0420` as you collect bags), and teleports `#288` (`TeleportTrap #1191`) together with a bottle of `FineWine` (`#528`, `TeleportTrap #1206`).
 
-Because both traps move the same `#288` object, you can only collect this bag once — whichever trigger you activate and loot first claims it.
+Because both traps move the same `#288` object, you can only collect this bag once — whichever trigger you activate and loot first claims it. Both the `0420` keypad trigger and the `420 Counter` odometer are part of Looking Glass's "rare spice" / 420 easter egg.
+
+---
+
+## Ship cargo hold secret (zombie crate)
+
+In the lower cargo hold of Captain Davidson's ship, a crate built from five sliding `3.5x4secret-door` panels (`#1980`, `#1989`, `#1991`, `#1992`, and `#1993`) conceals a body (`#2000` at `(447.7, 81.6, -20.8)`) alongside a **`JewelledDagger`** (`#2026` at `(449.0, 81.8, -20.2)`).
+
+Captain Davidson's ship log (`books/english/M02B11.STR`) only discusses spice smuggling and raiding Gilver's merchantmen, with no mention of the crate or the body, leaving it an unexplained environmental detail.
+
+### Why throwing the body into the sea plays a zombie groan
+
+- `#2000` is a **`FreshZombie`** (`-2393`), inheriting from `ZombieTypes` (`-1321`, `P$SpchVoice = "vzombie"`).
+- To keep it lying still like a corpse, the level places the **`M-NewSleeper`** metaprop (`-5704`, `P$CretPose = "bh114321"`) and **`P$AI_Mode = 5`** (`kAIM_Dead`) on it, while `P$FrobInfo = (1, 17, 0)` lets Garrett pick it up and carry it.
+- Unlike `M-PosedCorpse` (`-1832`), which zeroes `P$AirSupply = 0` and `P$BreathCon = (0, 0, 0)`, `M-NewSleeper` leaves breath settings untouched. `#2000` keeps `P$AirSupply = 4000` ms and inherits `ZombieTypes`'s `P$BreathCon` (`max_air = 4000`, `drown_freq = 500`, `drown_damage = 500`, compared to `12` HP).
+- When dropped into the ocean, Dark Engine's breath simulation drains the 4-second air supply and applies 500 drowning damage, slaying `#2000` (`SlayResult = 1`) and triggering its `vzombie` death groan.
 
 ---
 
