@@ -2,59 +2,78 @@
 
 # Mission 11: Precious Cargo
 
-Verified hidden Pirate Cave, secret compartments, unused script note, and high-value treasures for *Precious Cargo* (`miss14.mis`), the eleventh campaign mission in *Thief II: The Metal Age*.
+Hidden Pirate Cave, secret compartments, unused placeholder script note, and high-value treasures for *Precious Cargo*, the eleventh campaign mission in *Thief II: The Metal Age*.<sup>[&#91;1&#93;](#references)</sup>
 
 | At a Glance | Details |
 |---|---|
 | **Category** | [Campaign Missions](Missions#campaign-mission-list) |
-| **Mission File** | `miss14.mis` |
 | **Setting** | Markham's Isle & Submarine *Cetus Amicus* |
-| **Official Secrets** | `0` (`FindSecretTrap`) |
-| **Single Highest-Value Loot** | `400g` Gemstone (`#1156`) in the hidden Pirate Cave |
-| **Verified Against** | `miss14.mis`, `dark.gam`, `books/english/m14b01.str` |
+| **Official Secrets** | `0` |
+| **Single Highest-Value Loot** | `400g` Gemstone in the hidden Pirate Cave<sup>[&#91;1&#93;](#references)</sup> |
 
-**Contents:** [Hidden Pirate Cave (400g gemstone)](#hidden-pirate-cave-400g-gemstone) · [Lighthouse and submarine secrets](#lighthouse-and-submarine-secrets) · [High-value treasures](#high-value-treasures) · [Unused placeholder script](#unused-placeholder-script) · [See also](#see-also)
+**Contents:** [Hidden Pirate Cave (400g gemstone)](#hidden-pirate-cave-400g-gemstone) · [Lighthouse and submarine secrets](#lighthouse-and-submarine-secrets) · [High-value treasures](#high-value-treasures) · [Unused placeholder script](#unused-placeholder-script) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
 ## Hidden Pirate Cave (400g gemstone)
 
-A concealed coastal/underwater grotto (`MainPirate #878` / `Pirate #1283`) holds the single highest-value loot item in *Thief II*:
+A concealed coastal/underwater grotto holds the single highest-value loot item in *Thief II*:<sup>[&#91;1&#93;](#references)</sup>
 
-1. Follow the trail of **`PirateFlag`s** (`#444`, `#829`, `#866`, `#873`, `#881`, `#990`) into the hidden cave.
-2. Entering triggers Garrett's discovery voice-over (**`PirateFindVO #828`**) and passes a **`DeadfallTrap` (`#951`)**.
-3. Open **`SeaChest #435`** among the rotting barrels (`#962`, `#963`, `#973`) and wooden chairs to claim the **`400g` Gemstone (`#1156`)**.
-4. Watch for a **Haunt (`#726`)** teleported in by **`TeleportTrap #954`**.
+1. Follow the trail of **pirate flags** into the hidden cave.
+2. Entering triggers Garrett's discovery voice-over and passes a **deadfall trap**.
+3. Open the **sea chest** among the rotting barrels and wooden chairs to claim the **`400g` Gemstone**.
+4. Watch for a **Haunt** that teleports into the cave.
 
 ---
 
 ## Lighthouse and submarine secrets
 
-| Area | Door ObjID | Surroundings & How to Reach | Contents |
-|---|---|---|---|
-| **Lighthouse (`#486`)** | `#1063` (`3x6secret-door`, wood) | Flip **`Flat Switch #1065`** beside broken table `#554` and crates (`#564`, `#565`) to open `#1063`. | **`NavGlobe` (`#550`)**, three **Silver Coin Stacks** (`#1067`–`#1069`), **Healing Potion (`#261`)**, and **Water Crystal (`#1085`)**. |
-| **Submarine *Cetus Amicus* (`#336`)** | `#817`, `#823` (`3.5x4secret-door`) | Twin wall light switches operate hidden hull compartments: **`#812`/`#1239`** opens `#817`, and **`#86`/`#1240`** opens `#823`. | **Flares** (`#1151`, `#1152`) and hidden compartment access beside the sub pressure doors (`#778`, `#779`). |
-| **Staging area (`#385`)** | `#616` (`4x4SecretDoor`) | Flush hidden panel near three **Water Crystals** (`#735`, `#738`, `#860`) and a **Scouting Orb (`#870`)**. | Staging supply cache. |
+| Area | Surroundings & How to Reach | Contents |
+|---|---|---|
+| **Lighthouse** | Flip the flat wall switch beside the broken table and crates to open the wooden secret door. | **Navigation Globe**, three **Silver Coin Stacks**, **Healing Potion**, and **Water Crystal**.<sup>[&#91;1&#93;](#references)</sup> |
+| **Submarine *Cetus Amicus*** | Twin wall light switches operate hidden hull compartments near the submarine pressure doors. | **Flares** and hidden compartment access.<sup>[&#91;1&#93;](#references)</sup> |
+| **Staging area** | Flush hidden wall panel near three **Water Crystals** and a **Scouting Orb**. | Staging supply cache.<sup>[&#91;1&#93;](#references)</sup> |
 
 ---
 
 ## High-value treasures
 
-| Item | Value | Room / Area | Surroundings & How to Reach |
+| Item | Value | Area | Surroundings & How to Reach |
 |---|---:|---|---|
-| **Gemstone (`#1156`)** | `400g` | Pirate Cave (`Pirate #1283`) | Inside **`SeaChest #435`**, guarded by Haunt `#726` (`TeleportTrap #954`). |
-| **Gold Coin Stack (`#172`)** | `125g` | Cargo area (`Cargo #1282`) | Inside **`FootLocker #179`** near barrels (`#240`, `#488`, `#607`), statue `#211`, and `FootLocker #171`. |
-| **Purse (`#1090`)** | `100g` | Submarine (`#336`) | Near desk `#676`, chair `#677`, and pressure door `#322`. |
-| **Gold Vase (`#1083`)** | `100g` | Submarine (`#336`) | Near small table `#1071`, couch `#1062`, two Flashbombs (`#1040`, `#1041`), and Mine (`#1033`). |
-| **Purse (`#935`)** | `100g` | Outpost 1 (`#661`) | Near sealed crates (`#1216`, `#1217`), portal `#689`, and big floor lever `#684`. |
-| **Purse (`#924`)** | `100g` | Outpost 1 (`#661`) | Near gym lockers (`#441`, `#895`), **Air Potion (`#923`)**, and two Flashbombs (`#925`, `#926`). |
-| **Purse (`#690`)** | `100g` | Lighthouse (`#486`) | Carried by Mechanist guard `#348` near ladder `#500`. |
+| **Gemstone** | `400g` | Pirate Cave | Inside the sea chest, guarded by a teleporting Haunt.<sup>[&#91;1&#93;](#references)</sup> |
+| **Gold Coin Stack** | `125g` | Cargo area | Inside a footlocker near barrels, a statue, and another footlocker.<sup>[&#91;1&#93;](#references)</sup> |
+| **Purse** | `100g` | Submarine | Near the desk, chair, and pressure door.<sup>[&#91;1&#93;](#references)</sup> |
+| **Gold Vase** | `100g` | Submarine | Near the small table, couch, two Flashbombs, and Mine.<sup>[&#91;1&#93;](#references)</sup> |
+| **Purse** | `100g` | Outpost 1 | Near the sealed crates, portal, and big floor lever.<sup>[&#91;1&#93;](#references)</sup> |
+| **Purse** | `100g` | Outpost 1 | Near the gym lockers, **Air Potion**, and two Flashbombs.<sup>[&#91;1&#93;](#references)</sup> |
+| **Purse** | `100g` | Lighthouse | Carried by a Mechanist guard near the ladder.<sup>[&#91;1&#93;](#references)</sup> |
 
 ---
 
 ## Unused placeholder script
 
-- **`books/english/m14b01.str`** is an unassigned placeholder note describing the prescripted conversation between Garrett and *"Lotus, the Pagancicle"*.
+- An unassigned placeholder text file in the mission's book archive describes the prescripted conversation between Garrett and *"Lotus, the Pagancicle"*.<sup>[&#91;2&#93;](#references)</sup>
+
+---
+
+## Technical Data
+
+| Feature | ObjID(s) / Internal Names |
+|---|---|
+| Mission File | `miss14.mis` (`FindSecretTrap` count: `0`) |
+| Pirate Cave | `MainPirate #878` / `Pirate #1283`, `PirateFlag`s (`#444`, `#829`, `#866`, `#873`, `#881`, `#990`), `PirateFindVO #828`, `DeadfallTrap #951`, `SeaChest #435`, barrels `#962`/`#963`/`#973`, `Gemstone #1156` (`400g`), `Haunt #726` (`TeleportTrap #954`) |
+| Lighthouse (`#486`) | `Flat Switch #1065`, broken table `#554`, crates `#564`/`#565`, wood `3x6secret-door #1063`, `NavGlobe #550`, Silver Coin Stacks `#1067`–`#1069`, Healing Potion `#261`, Water Crystal `#1085` |
+| Submarine *Cetus Amicus* (`#336`) | Twin light switches `#812`/`#1239` → `3.5x4secret-door #817`, `#86`/`#1240` → `#823`; Flares `#1151`/`#1152`; pressure doors `#778`/`#779` |
+| Staging area (`#385`) | `4x4SecretDoor #616`, Water Crystals `#735`/`#738`/`#860`, Scouting Orb `#870` |
+| High-value loot | `GoldCoinStack #172` (`125g`, `Cargo #1282`, `FootLocker #179`, barrels `#240`/`#488`/`#607`, statue `#211`, `FootLocker #171`); `Purse #1090` (`100g`, `#336`, desk `#676`, chair `#677`, door `#322`); `GoldVase #1083` (`100g`, `#336`, table `#1071`, couch `#1062`, Flashbombs `#1040`/`#1041`, Mine `#1033`); `Purse #935` (`100g`, Outpost 1 `#661`, crates `#1216`/`#1217`, portal `#689`, lever `#684`); `Purse #924` (`100g`, `#661`, gym lockers `#441`/`#895`, Air Potion `#923`, Flashbombs `#925`/`#926`); `Purse #690` (`100g`, `#486`, guard `#348`, ladder `#500`) |
+| Unused placeholder script | `books/english/m14b01.str` (*"Lotus, the Pagancicle"*) |
+
+---
+
+## References
+
+1. `miss14.mis` and `dark.gam`.
+2. `books/english/m14b01.str` (unassigned in `miss14.mis`).
 
 ---
 

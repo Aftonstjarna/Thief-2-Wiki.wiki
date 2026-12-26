@@ -2,50 +2,65 @@
 
 # Mission 05: Eavesdropping
 
-Verified secret areas and high-value treasures for *Eavesdropping* (`miss6.mis`), the fifth campaign mission in *Thief II: The Metal Age*.
+Secret areas and high-value treasures for *Eavesdropping*, the fifth campaign mission in *Thief II: The Metal Age*.<sup>[&#91;1&#93;](#references)</sup>
 
 | At a Glance | Details |
 |---|---|
 | **Category** | [Campaign Missions](Missions#campaign-mission-list) |
-| **Mission File** | `miss6.mis` |
 | **Setting** | Mechanist Seminary |
-| **Official Secrets** | `0` (`FindSecretTrap`) |
-| **Verified Against** | `miss6.mis`, `dark.gam` |
+| **Official Secrets** | `0` |
 
-**Contents:** [Hidden corpse pit and gold ring](#hidden-corpse-pit-and-gold-ring) · [Underground haunt catacombs](#underground-haunt-catacombs) · [High-value treasures](#high-value-treasures) · [See also](#see-also)
+**Contents:** [Hidden corpse pit and gold ring](#hidden-corpse-pit-and-gold-ring) · [Underground haunt catacombs](#underground-haunt-catacombs) · [High-value treasures](#high-value-treasures) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
 ## Hidden corpse pit and gold ring
 
-In the **Servant Shop (`ServantShop` `#350`)**, near the lab equipment (`#62`) and door `#26`:
+In the **Servant Shop**, near the lab equipment and entry door:<sup>[&#91;1&#93;](#references)</sup>
 
-1. Locate and flip the hidden **`Flat Switch #452`** on the wall.
-2. Stone secret door **`#705` (`7x6secret-door`)** slides open into a concealed body pit (`Bodies` `#391`).
-3. Inside sit corpses (`#446`, `#447`, `#450`), a buzzing cloud of flies (`#451`), and a **`100g` Gold Ring (`#411`)**.
+1. Locate and flip the hidden **flat wall switch**.
+2. A stone secret door slides open into a concealed body pit.
+3. Inside sit several corpses, a buzzing cloud of flies, and a **`100g` Gold Ring**.
 
 ---
 
 ## Underground haunt catacombs
 
-Beneath the seminary lies the **Catacombs (`#382`)**, a torture crypt patrolled by **two Haunts (`#92`, `#94`)**:
+Beneath the seminary lies the **Catacombs**, a torture crypt patrolled by **two Haunts**:<sup>[&#91;1&#93;](#references)</sup>
 
-- The crypt contains an Iron Maiden (`#570`), a Rack (`#571`), an Altar (`#607`), blood stains (`#170`), and a bedroll (`#606`).
-- Open **`LC_Chest #604`** near the rack and altar to claim a **`200g` Necklace (`#357` — `100` gold + `100` gems)**.
-- A Healing Potion (`#534`) sits near `FootLocker #603` on the north side of the crypt.
+- The crypt contains an Iron Maiden, a Rack, an Altar, blood stains, and a bedroll.
+- Open the chest near the rack and altar to claim a **`200g` Necklace (`100` gold + `100` gems)**.
+- A Healing Potion sits near the footlocker on the north side of the crypt.
 
 ---
 
 ## High-value treasures
 
-| Item | Value | Room / Area | Surroundings & How to Reach |
+| Item | Value | Area | Surroundings & How to Reach |
 |---|---:|---|---|
-| **Necklace (`#779`)** | `200g` (`100` gold, `100` gems) | 3rd-floor quarters (`ThirdFloor` `#264`) | Inside **`Chest #531`** beside bed `#39`, note `m06b08` (`#428`), ladder `#524`, and two small Mechanist angel statues (`#435`, `#622`). |
-| **Necklace (`#357`)** | `200g` (`100` gold, `100` gems) | Catacombs (`#382`) | Inside **`LC_Chest #604`** near the Rack (`#571`) and Altar (`#607`), guarded by two Haunts (`#92`, `#94`). |
-| **Tiara (`#701`)** | `125g` (`75` gold, `50` gems) | Center Sanctuary (`CenterSanct` `#361`) | Resting among the pews (`#497`–`#505`) right beside papyrus note `m06b06` (`#714`). |
-| **Gold Coin Stack (`#1145`)** | `100g` | Acolytes (`#632`) | Inside **`MoneyBox #1144`** near FootLocker `#483`, desk chairs (`#74`, `#81`), and broken table `#575`. |
-| **Gold Coin Stack (`#794`)** | `100g` | Cathedral (`#983`) | Inside **`FootLocker #663`** beside the Crayman trophy (`#648`), Statue `#652`, and sealed crate (`#665`). |
-| **Gold Ring (`#411`)** | `100g` | Servant Shop body pit (`Bodies` `#391`) | Behind stone secret door `#705`, opened by `Flat Switch #452` in `ServantShop` (`#350`). |
+| **Necklace** | `200g` (`100` gold, `100` gems) | 3rd-floor quarters | Inside the chest beside the bed, note, ladder, and two small Mechanist angel statues.<sup>[&#91;1&#93;](#references)</sup> |
+| **Necklace** | `200g` (`100` gold, `100` gems) | Catacombs | Inside the chest near the Rack and Altar, guarded by two Haunts.<sup>[&#91;1&#93;](#references)</sup> |
+| **Tiara** | `125g` (`75` gold, `50` gems) | Center Sanctuary | Resting among the pews right beside a papyrus note.<sup>[&#91;1&#93;](#references)</sup> |
+| **Gold Coin Stack** | `100g` | Acolytes' quarters | Inside a moneybox near a footlocker, desk chairs, and a broken table.<sup>[&#91;1&#93;](#references)</sup> |
+| **Gold Coin Stack** | `100g` | Cathedral | Inside a footlocker beside the Crayman trophy, a statue, and a sealed crate.<sup>[&#91;1&#93;](#references)</sup> |
+| **Gold Ring** | `100g` | Servant Shop body pit | Behind the stone secret door opened by the flat wall switch in the Servant Shop.<sup>[&#91;1&#93;](#references)</sup> |
+
+---
+
+## Technical Data
+
+| Feature | ObjID(s) / Internal Names |
+|---|---|
+| Mission File | `miss6.mis` (`FindSecretTrap` count: `0`) |
+| Servant Shop body pit | `ServantShop` (`#350`), lab equipment `#62`, door `#26`, `Flat Switch #452`, `7x6secret-door #705`, room `Bodies` (`#391`), corpses `#446`/`#447`/`#450`, flies `#451`, `GoldRing #411` (`100g`) |
+| Catacombs | Room `#382`, Haunts `#92`/`#94`, Iron Maiden `#570`, Rack `#571`, Altar `#607`, blood stains `#170`, bedroll `#606`, `LC_Chest #604`, `Necklace #357` (`200g`), Healing Potion `#534`, `FootLocker #603` |
+| Other high-value loot | `Necklace #779` (`200g`, `ThirdFloor #264`, `Chest #531`, bed `#39`, note `m06b08`/`#428`, ladder `#524`, statues `#435`/`#622`); `Tiara #701` (`125g`, `CenterSanct #361`, pews `#497`–`#505`, `m06b06`/`#714`); `GoldCoinStack #1145` (`100g`, `Acolytes #632`, `MoneyBox #1144`, `FootLocker #483`, chairs `#74`/`#81`, table `#575`); `GoldCoinStack #794` (`100g`, `Cathedral #983`, `FootLocker #663`, Crayman trophy `#648`, Statue `#652`, crate `#665`) |
+
+---
+
+## References
+
+1. `miss6.mis` and `dark.gam`.
 
 ---
 
